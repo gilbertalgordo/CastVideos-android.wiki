@@ -6,3 +6,6 @@ Welcome to the CastVideos-android wiki!
 
 [![Microsoft Defender For Devops](https://github.com/gilbertalgordo/CastVideos-android/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/CastVideos-android/actions/workflows/defender-for-devops.yml)
 
+[![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/CastVideos-android/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/CastVideos-android/actions/workflows/msvc.yml)
+
+
