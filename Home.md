@@ -8,4 +8,6 @@ Welcome to the CastVideos-android wiki!
 
 [![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/CastVideos-android/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/CastVideos-android/actions/workflows/msvc.yml)
 
+[![CodeQL](https://github.com/gilbertalgordo/CastVideos-android/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/CastVideos-android/actions/workflows/codeql.yml)
+
 
