@@ -10,4 +10,7 @@ Welcome to the CastVideos-android wiki!
 
 [![CodeQL](https://github.com/gilbertalgordo/CastVideos-android/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/CastVideos-android/actions/workflows/codeql.yml)
 
+[![CodeQL](https://github.com/gilbertalgordo/CastVideos-android/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/CastVideos-android/actions/workflows/github-code-scanning/codeql)
+
+
 
